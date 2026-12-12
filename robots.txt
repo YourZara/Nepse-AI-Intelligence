@@ -1,0 +1,5 @@
+# robots.txt — nepse.myzara.us.ci
+User-agent: *
+Allow: /
+
+Sitemap: https://nepse.myzara.us.ci/sitemap.xml
