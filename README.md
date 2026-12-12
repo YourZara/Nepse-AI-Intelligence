@@ -8,6 +8,7 @@
 
 [![Live Flagship](https://img.shields.io/badge/Live_Flagship-floorsheet.vercel.app-00E676?style=for-the-badge&logo=vercel&logoColor=white)](https://floorsheet.vercel.app)
 [![Coverage](https://img.shields.io/badge/Repository_Index-12_Repos_·_3_Accounts-2088FF?style=for-the-badge)](#repository-index)
+[![Main Site](https://img.shields.io/badge/Main_Site-jagdishsah.com.np-FF6B35?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://jagdishsah.com.np)
 [![Engineered By](https://img.shields.io/badge/Engineered_By-Jagdish_Sah-3776AB?style=for-the-badge)](https://github.com/jagdishsah126)
 
 </div>
@@ -24,7 +25,7 @@ An **index, not a codebase**. Every NEPSE project lives in its own repository, s
 | [@Jagdishsah](https://github.com/Jagdishsah) | Analysis, notebooks, and personal ledger tooling |
 | [@DayaSah](https://github.com/DayaSah) | R&D sources, storage backends, and dashboards |
 
-All three are authored and maintained by **Jagdish Sah**; development is agent-assisted via [YourZara](https://github.com/YourZara).
+All three are authored and maintained by **Jagdish Sah** — main site: **[jagdishsah.com.np](https://jagdishsah.com.np)**. Extra accounts are used for experiments; [@YourZara](https://github.com/YourZara) is the account dedicated to AI-agent work, and agent-assisted development happens there.
 
 ---
 
@@ -116,6 +117,6 @@ Direction of the umbrella effort, as the repos currently work toward:
 
 <div align="center">
 
-*Engineered by Jagdish Sah across @jagdishsah126 · @Jagdishsah · @DayaSah — with agent-assisted development via [YourZara](https://github.com/YourZara).*
+*Owned and maintained by [Jagdish Sah](https://jagdishsah.com.np) · [jagdishsah.com.np](https://jagdishsah.com.np) — across @jagdishsah126 · @Jagdishsah · @DayaSah — with agent-assisted development on the AI-agent account [@YourZara](https://github.com/YourZara).*
 
 </div>
